@@ -1,0 +1,50 @@
+<style>
+  body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+  }
+
+  header {
+    background: #003893;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #E30613;
+  }
+
+  .contenedor {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .caja {
+    flex: 1;
+    background: white;
+    border: 2px solid #003893;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .caja img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+
+  .caja h2 {
+    color: #003893;
+    margin-top: 0;
+  }
+
+
+  @media (max-width: 768px) {
+    .contenedor {
+      flex-direction: column;
+    }
+  }
+</style>
