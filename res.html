@@ -1,0 +1,86 @@
+<html>
+<head>
+<meta charset=UTF-8>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Maquina</title>
+
+<style>
+  body {
+    margin: 0;
+    font-family: Times New Roman, sans-serif;
+    background-color: #f4f6f9;
+  }
+
+  header {
+    background: #003893;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 5px solid #E30613;
+  }
+
+  .contenedor {
+    display: flex;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .caja {
+    flex: 1;
+    background: white;
+    border: 2px solid #003893;
+    border-radius: 8px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .caja img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 12px;
+  }
+
+  .caja h2 {
+    color: #003893;
+    margin-top: 0;
+  }
+
+
+  @media (max-width: 768px) {
+    .contenedor {
+      flex-direction: column;
+    }
+  }
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>CF Cruz Azul</h1>
+</header>
+
+<div class="contenedor">
+  <div class="caja">
+    <img src="img/ca.jpg" alt="Historia de Cruz Azul">
+    <h2>Historia</h2>
+    <p>10 titulos de Liga MX respaldan a La Maquina.</p>
+  </div>
+
+  <div class="caja">
+    <img src="img/es.jpg" alt="Estadio de Cruz Azul">
+    <h2>Estadio</h2>
+    <p>Estadio Ciudad de los Deportes, CDMX.</p>
+  </div>
+
+  <div class="caja">
+    <img src="img/mo.jpg" alt="SOLO UN DIA VUELVE A MI SOLO UN DIA">
+    <h2>Andres Montaño</h2>
+    <p>De sangre azul.</p>
+  </div>
+</div>
+
+</body>
+</html>
